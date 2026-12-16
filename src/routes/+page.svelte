@@ -110,7 +110,7 @@
 				in:fly|global={{ y: 50, duration: 500, delay: 100 + index * 150 }}
 				class="flex flex-col overflow-hidden transition-all duration-300 ease-out hover:scale-[1.005]"
 			>
-				<div class="aspect-2/3 w-full overflow-hidden">
+				<div class="aspect-4/5 w-full overflow-hidden">
 					<img
 						class="h-full w-full object-cover"
 						src={project.projectCover}
