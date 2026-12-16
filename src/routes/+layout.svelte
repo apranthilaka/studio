@@ -10,9 +10,11 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-<div class="bg-app m-auto flex h-screen w-full max-w-[1440px] flex-col items-center justify-center">
+<div
+	class="bg-app m-auto flex h-screen w-full flex-col items-center justify-center justify-start border border-red-500"
+>
 	<header
-		class="flex h-17 w-full shrink-0 flex-row items-center justify-between text-sm dark:border-zinc-800"
+		class="flex h-17 w-full max-w-[1440px] shrink-0 flex-row items-center justify-between text-sm dark:border-zinc-800"
 	>
 		<div class="flex flex-row items-center gap-4">
 			<div>
@@ -29,9 +31,11 @@
 	</header>
 
 	<main
-		class="no-scrollbar no-scrollbar min-h-0 w-full flex-1 flex-col items-center gap-10 overflow-x-hidden overflow-y-auto pb-10"
+		class="no-scrollbar no-scrollbar flex min-h-0 w-full flex-col items-center justify-start overflow-x-hidden overflow-y-auto pb-10"
 	>
-		{@render children()}
+		<div class="w-full max-w-[1440px]">
+			{@render children()}
+		</div>
 	</main>
 </div>
 
