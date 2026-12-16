@@ -10,4 +10,40 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-{@render children()}
+<div class="bg-app m-auto flex h-screen w-full max-w-[1440px] flex-col items-center justify-center">
+	<header
+		class="flex h-17 w-full shrink-0 flex-row items-center justify-between text-sm dark:border-zinc-800"
+	>
+		<div class="flex flex-row items-center gap-4">
+			<div>
+				<a class=" text-lg font-semibold text-slate-950" href="./"> Monk Work Studio </a>
+			</div>
+		</div>
+
+		<div class="flex flex-row items-center gap-5">
+			<a target="_blank" class=" cursor-not-allowed text-neutral-700" href="#"> About Us </a>
+			<a class=" text-neutral-700" href="/projects"> Work </a>
+
+			<a class=" text-neutral-700" href="/projects"> Contact </a>
+		</div>
+	</header>
+
+	<main
+		class="no-scrollbar no-scrollbar min-h-0 w-full flex-1 flex-col items-center gap-10 overflow-x-hidden overflow-y-auto pb-10"
+	>
+		{@render children()}
+	</main>
+</div>
+
+<style>
+	/* Hide scrollbar for Chrome, Safari, and Opera */
+	.no-scrollbar::-webkit-scrollbar {
+		display: none;
+	}
+
+	/* Hide scrollbar for IE, Edge, and Firefox */
+	.no-scrollbar {
+		-ms-overflow-style: none; /* IE and Edge */
+		scrollbar-width: none; /* Firefox */
+	}
+</style>
