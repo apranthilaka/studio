@@ -94,7 +94,9 @@
 			<div class="mb-2">
 				Monkwork crafts original brand identities, graphic design, photography, and video. In a
 				digital world full of AI, audiences are actively searching for what’s genuine. We deliver
-				authentic, human-made work that sets your company apart and earns real customer trust.
+				authentic, human-made work that sets your company apart and earns real customer trust. We
+				don’t use AI for our work, everything we create is original, embracing human emotion,
+				creativity, and real human effort over automation.
 			</div>
 		</div>
 	{/if}
