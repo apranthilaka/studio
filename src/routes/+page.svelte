@@ -25,7 +25,7 @@
 			projectCover: northbeamPayCover,
 			description:
 				'A vibrant visual identity and editorial system for a culture-forward creative festival, balancing bold typography with a warm, sunlit palette.',
-			projectUrl: '/projects/northbeampay'
+			projectUrl: '/northbeampay'
 		},
 
 		{
@@ -33,35 +33,35 @@
 			projectCover: canopymetricsCover,
 			description:
 				'A nature-led brand world for an independent goods company, built through organic forms, expressive print, and considered packaging.',
-			projectUrl: '/projects/canopymetrics'
+			projectUrl: '/canopymetrics'
 		},
 		{
 			projectName: 'Good Measure',
 			projectCover: vanguardFinancialCover,
 			description:
 				'A playful identity and campaign for a modern craft spirits studio, pairing rich illustration with a precise, collectible design language.',
-			projectUrl: '/projects/vanguardfinancial'
+			projectUrl: '/vanguardfinancial'
 		},
 		{
 			projectName: 'Field Notes',
 			projectCover: StackStoreCover,
 			description:
 				'A tactile publication and digital archive celebrating everyday landscapes through photography, interviews, maps, and experimental layouts.',
-			projectUrl: '/projects/stackstore'
+			projectUrl: '/stackstore'
 		},
 		{
 			projectName: 'Kinetica',
 			projectCover: eyeCandyCover,
 			description:
 				'A motion-led identity for an independent design studio, exploring rhythm, transformation, and bright geometric forms across digital and print.',
-			projectUrl: '/projects/eyecandy'
+			projectUrl: '/eyecandy'
 		},
 		{
 			projectName: 'Sunday Service',
 			projectCover: northbeamPayCover,
 			description:
 				'A relaxed hospitality brand and launch campaign rooted in long lunches, local makers, expressive menus, and sun-drenched moments.',
-			projectUrl: '/projects/northbeampay'
+			projectUrl: '/northbeampay'
 		},
 
 		{
@@ -69,14 +69,14 @@
 			projectCover: canopymetricsCover,
 			description:
 				'A bold brand refresh for a community arts space, translating its creative energy into a flexible sign system and an inviting digital experience.',
-			projectUrl: '/projects/canopymetrics'
+			projectUrl: './canopymetrics'
 		},
 		{
 			projectName: 'Odd Objects',
 			projectCover: vanguardFinancialCover,
 			description:
 				'A whimsical art direction project celebrating curious objects, unconventional materials, and the visual stories hidden in ordinary things.',
-			projectUrl: '/projects/vanguardfinancial'
+			projectUrl: './vanguardfinancial'
 		}
 	]);
 </script>

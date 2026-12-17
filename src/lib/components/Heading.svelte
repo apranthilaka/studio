@@ -7,7 +7,7 @@
 		{heading}
 	</p>
 
-	<p class=" mt-2 text-base text-neutral-900">
+	<p class=" mt-1 text-base text-neutral-900">
 		{content}
 	</p>
 </div>

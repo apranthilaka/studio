@@ -4,15 +4,26 @@
 	import type { LayoutProps } from './$types';
 
 	let { children }: LayoutProps = $props();
+
+	import { afterNavigate } from '$app/navigation';
+
+	let container;
+
+	afterNavigate(({ type }) => {
+		// leave back/forward alone
+		if (type !== 'popstate') {
+			container?.scrollTo({ top: 0, behavior: 'instant' });
+		}
+	});
 </script>
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-<div class="bg-app m-auto flex h-screen w-full flex-col items-center justify-start">
+<div class="bg-app m-auto flex h-screen w-full flex-col items-center justify-start px-10 2xl:p-0">
 	<header
-		class="flex h-17 w-full max-w-[1440px] shrink-0 flex-row items-center justify-between text-sm"
+		class="flex h-20 w-full max-w-[1440px] shrink-0 flex-row items-center justify-between text-sm"
 	>
 		<div class="flex flex-row items-center gap-4">
 			<div>
@@ -22,14 +33,15 @@
 
 		<div class="flex flex-row items-center gap-5">
 			<a target="_blank" class=" cursor-not-allowed text-neutral-950" href="#"> About Us </a>
-			<a class=" text-neutral-950" href="/projects"> Work </a>
+			<!-- <a class=" text-neutral-950" href="/projects"> Projects </a> -->
 
 			<a class=" text-neutral-950" href="/projects"> Contact </a>
 		</div>
 	</header>
 
 	<main
-		class="no-scrollbar no-scrollbar flex min-h-0 w-full flex-col items-center justify-start overflow-x-hidden overflow-y-auto pb-10"
+		bind:this={container}
+		class="no-scrollbar no-scrollbar flex h-screen min-h-0 w-full flex-col items-center justify-start overflow-x-hidden overflow-y-auto pb-10"
 	>
 		<div class="w-full max-w-[1440px]">
 			{@render children()}
