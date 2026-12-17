@@ -16,7 +16,7 @@
 	>
 		<div class="flex flex-row items-center gap-4">
 			<div>
-				<a class=" text-lg font-semibold text-neutral-950" href="./"> Monk Work Studio </a>
+				<a class=" text-lg font-semibold text-neutral-950" href="/"> Monk Work Studio </a>
 			</div>
 		</div>
 

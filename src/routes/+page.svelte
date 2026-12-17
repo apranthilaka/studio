@@ -1,4 +1,5 @@
 <script>
+	import Heading from '#lib/components/Heading.svelte';
 	import { fly } from 'svelte/transition';
 
 	let show = $state(false);
@@ -20,61 +21,61 @@
 
 	let projectList = $state([
 		{
-			projectName: 'Northbeam Pay',
+			projectName: 'Solstice',
 			projectCover: northbeamPayCover,
 			description:
-				'Clearpath for Northbeam Pay, Redesigning a small-business payments platform to replace fragmented screens with clear transaction feedback, reliable document uploads, and trustworthy revenue data.',
+				'A vibrant visual identity and editorial system for a culture-forward creative festival, balancing bold typography with a warm, sunlit palette.',
 			projectUrl: '/projects/northbeampay'
 		},
 
 		{
-			projectName: 'Canopy Metrics',
+			projectName: 'Wild Common',
 			projectCover: canopymetricsCover,
 			description:
-				'Canopy Metrics Designing an enterprise ESG reporting platform from the ground up to replace scattered supplier spreadsheets with automated emissions tracking and audit-ready compliance.',
+				'A nature-led brand world for an independent goods company, built through organic forms, expressive print, and considered packaging.',
 			projectUrl: '/projects/canopymetrics'
 		},
 		{
-			projectName: 'Vanguard Financial',
+			projectName: 'Good Measure',
 			projectCover: vanguardFinancialCover,
 			description:
-				'Vanguard Financial Systems (VFS) for Aether Treasury Redesigning an enterprise treasury platform to replace manual spreadsheets with real-time cash tracking and automated currency hedging.',
+				'A playful identity and campaign for a modern craft spirits studio, pairing rich illustration with a precise, collectible design language.',
 			projectUrl: '/projects/vanguardfinancial'
 		},
 		{
-			projectName: 'StackStore',
+			projectName: 'Field Notes',
 			projectCover: StackStoreCover,
 			description:
-				'StackStore UX Revamp As part of a recent UX initiative, I collaborated with a local e-commerce platform to audit the existing experience and solve critical usability bottlenecks. This case study highlights key friction points discovered during the audit and details the targeted design solutions implemented to optimize the overall user journey.',
+				'A tactile publication and digital archive celebrating everyday landscapes through photography, interviews, maps, and experimental layouts.',
 			projectUrl: '/projects/stackstore'
 		},
 		{
-			projectName: 'Components',
+			projectName: 'Kinetica',
 			projectCover: eyeCandyCover,
 			description:
-				'I love designing and experimenting with app components. After years of bringing ideas to life in Figma, I moved to code to explore polished interactions, responsive layouts, and real-world behavior—then test the results here.',
+				'A motion-led identity for an independent design studio, exploring rhythm, transformation, and bright geometric forms across digital and print.',
 			projectUrl: '/projects/eyecandy'
 		},
 		{
-			projectName: 'Northbeam Pay',
+			projectName: 'Sunday Service',
 			projectCover: northbeamPayCover,
 			description:
-				'Clearpath for Northbeam Pay, Redesigning a small-business payments platform to replace fragmented screens with clear transaction feedback, reliable document uploads, and trustworthy revenue data.',
+				'A relaxed hospitality brand and launch campaign rooted in long lunches, local makers, expressive menus, and sun-drenched moments.',
 			projectUrl: '/projects/northbeampay'
 		},
 
 		{
-			projectName: 'Canopy Metrics',
+			projectName: 'The Green Room',
 			projectCover: canopymetricsCover,
 			description:
-				'Canopy Metrics Designing an enterprise ESG reporting platform from the ground up to replace scattered supplier spreadsheets with automated emissions tracking and audit-ready compliance.',
+				'A bold brand refresh for a community arts space, translating its creative energy into a flexible sign system and an inviting digital experience.',
 			projectUrl: '/projects/canopymetrics'
 		},
 		{
-			projectName: 'Vanguard Financial',
+			projectName: 'Odd Objects',
 			projectCover: vanguardFinancialCover,
 			description:
-				'Vanguard Financial Systems (VFS) for Aether Treasury Redesigning an enterprise treasury platform to replace manual spreadsheets with real-time cash tracking and automated currency hedging.',
+				'A whimsical art direction project celebrating curious objects, unconventional materials, and the visual stories hidden in ordinary things.',
 			projectUrl: '/projects/vanguardfinancial'
 		}
 	]);
@@ -86,18 +87,14 @@
 			in:fly={{ y: 20, duration: 700 }}
 			class="flex max-w-[800px] flex-col items-start justify-start"
 		>
-			<div class="mb-2 text-lg font-semibold text-neutral-950">
-				100% Human. Zero AI. Built for Trust.
-			</div>
-			<!-- <span class="my-1 dark:text-orange-500">⌁</span> -->
-
-			<div class="mb-2">
-				Monkwork crafts original brand and visual identities. In a digital world full of AI,
+			<Heading
+				heading="100% Human. Zero AI. Built for Trust."
+				content="Monkwork crafts original brand and visual identities. In a digital world full of AI,
 				audiences are actively searching for what’s genuine. We deliver authentic, human-made work
 				that sets your company apart and earns real customer trust. We don’t use AI for our work,
 				everything we create is original, embracing human emotion, creativity, and real human effort
-				over automation.
-			</div>
+				over automation."
+			/>
 		</div>
 	{/if}
 </div>
@@ -108,7 +105,7 @@
 			<a
 				href={project.projectUrl}
 				in:fly|global={{ y: 50, duration: 500, delay: 100 + index * 150 }}
-				class="flex flex-col overflow-hidden transition-all duration-300 ease-out hover:scale-[1.005]"
+				class="mb-3 flex flex-col overflow-hidden transition-all duration-300 ease-out hover:scale-[1.005]"
 			>
 				<div class="aspect-4/5 w-full overflow-hidden">
 					<img
@@ -117,11 +114,11 @@
 						alt={project.projectName}
 					/>
 				</div>
-				<div class="flex-1 bg-white py-5">
+				<div class="flex-1 bg-white py-3">
 					<p class="text-lg font-semibold">
 						{project.projectName}
 					</p>
-					<p class="line-clamp-2 text-slate-500">
+					<p class="mt-1 line-clamp-2 text-neutral-800">
 						{project.description}
 					</p>
 				</div>
