@@ -11,7 +11,7 @@
 	const northbeamPayCover =
 		'https://images.unsplash.com/photo-1795792453735-4f5eda246e30?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const canopymetricsCover =
-		'https://images.unsplash.com/photo-1796022483025-12321ab4b5e7?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+		'https://images.unsplash.com/photo-1761682708053-f3fa46cf5c92?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const vanguardFinancialCover =
 		'https://images.unsplash.com/photo-1795258161765-fe3a0ac929ce?q=80&w=1936&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
 	const StackStoreCover =
