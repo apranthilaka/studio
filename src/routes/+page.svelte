@@ -20,7 +20,7 @@
 
 	let projectList = $state([
 		{
-			projectName: '01. Northbeam Pay',
+			projectName: 'Northbeam Pay',
 			projectCover: northbeamPayCover,
 			description:
 				'Clearpath for Northbeam Pay, Redesigning a small-business payments platform to replace fragmented screens with clear transaction feedback, reliable document uploads, and trustworthy revenue data.',
@@ -28,35 +28,35 @@
 		},
 
 		{
-			projectName: '02. Canopy Metrics',
+			projectName: 'Canopy Metrics',
 			projectCover: canopymetricsCover,
 			description:
 				'Canopy Metrics Designing an enterprise ESG reporting platform from the ground up to replace scattered supplier spreadsheets with automated emissions tracking and audit-ready compliance.',
 			projectUrl: '/projects/canopymetrics'
 		},
 		{
-			projectName: '03. Vanguard Financial',
+			projectName: 'Vanguard Financial',
 			projectCover: vanguardFinancialCover,
 			description:
 				'Vanguard Financial Systems (VFS) for Aether Treasury Redesigning an enterprise treasury platform to replace manual spreadsheets with real-time cash tracking and automated currency hedging.',
 			projectUrl: '/projects/vanguardfinancial'
 		},
 		{
-			projectName: '04. StackStore',
+			projectName: 'StackStore',
 			projectCover: StackStoreCover,
 			description:
 				'StackStore UX Revamp As part of a recent UX initiative, I collaborated with a local e-commerce platform to audit the existing experience and solve critical usability bottlenecks. This case study highlights key friction points discovered during the audit and details the targeted design solutions implemented to optimize the overall user journey.',
 			projectUrl: '/projects/stackstore'
 		},
 		{
-			projectName: '05. Components',
+			projectName: 'Components',
 			projectCover: eyeCandyCover,
 			description:
 				'I love designing and experimenting with app components. After years of bringing ideas to life in Figma, I moved to code to explore polished interactions, responsive layouts, and real-world behavior—then test the results here.',
 			projectUrl: '/projects/eyecandy'
 		},
 		{
-			projectName: '06. Northbeam Pay',
+			projectName: 'Northbeam Pay',
 			projectCover: northbeamPayCover,
 			description:
 				'Clearpath for Northbeam Pay, Redesigning a small-business payments platform to replace fragmented screens with clear transaction feedback, reliable document uploads, and trustworthy revenue data.',
@@ -64,14 +64,14 @@
 		},
 
 		{
-			projectName: '07. Canopy Metrics',
+			projectName: 'Canopy Metrics',
 			projectCover: canopymetricsCover,
 			description:
 				'Canopy Metrics Designing an enterprise ESG reporting platform from the ground up to replace scattered supplier spreadsheets with automated emissions tracking and audit-ready compliance.',
 			projectUrl: '/projects/canopymetrics'
 		},
 		{
-			projectName: '08. Vanguard Financial',
+			projectName: 'Vanguard Financial',
 			projectCover: vanguardFinancialCover,
 			description:
 				'Vanguard Financial Systems (VFS) for Aether Treasury Redesigning an enterprise treasury platform to replace manual spreadsheets with real-time cash tracking and automated currency hedging.',
@@ -92,11 +92,11 @@
 			<!-- <span class="my-1 dark:text-orange-500">⌁</span> -->
 
 			<div class="mb-2">
-				Monkwork crafts original brand identities, graphic design, photography, and video. In a
-				digital world full of AI, audiences are actively searching for what’s genuine. We deliver
-				authentic, human-made work that sets your company apart and earns real customer trust. We
-				don’t use AI for our work, everything we create is original, embracing human emotion,
-				creativity, and real human effort over automation.
+				Monkwork crafts original brand and visual identities. In a digital world full of AI,
+				audiences are actively searching for what’s genuine. We deliver authentic, human-made work
+				that sets your company apart and earns real customer trust. We don’t use AI for our work,
+				everything we create is original, embracing human emotion, creativity, and real human effort
+				over automation.
 			</div>
 		</div>
 	{/if}

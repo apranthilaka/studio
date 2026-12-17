@@ -10,23 +10,21 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-<div
-	class="bg-app m-auto flex h-screen w-full flex-col items-center justify-center justify-start border border-red-500"
->
+<div class="bg-app m-auto flex h-screen w-full flex-col items-center justify-start">
 	<header
-		class="flex h-17 w-full max-w-[1440px] shrink-0 flex-row items-center justify-between text-sm dark:border-zinc-800"
+		class="flex h-17 w-full max-w-[1440px] shrink-0 flex-row items-center justify-between text-sm"
 	>
 		<div class="flex flex-row items-center gap-4">
 			<div>
-				<a class=" text-lg font-semibold text-slate-950" href="./"> Monk Work Studio </a>
+				<a class=" text-lg font-semibold text-neutral-950" href="./"> Monk Work Studio </a>
 			</div>
 		</div>
 
 		<div class="flex flex-row items-center gap-5">
-			<a target="_blank" class=" cursor-not-allowed text-neutral-700" href="#"> About Us </a>
-			<a class=" text-neutral-700" href="/projects"> Work </a>
+			<a target="_blank" class=" cursor-not-allowed text-neutral-950" href="#"> About Us </a>
+			<a class=" text-neutral-950" href="/projects"> Work </a>
 
-			<a class=" text-neutral-700" href="/projects"> Contact </a>
+			<a class=" text-neutral-950" href="/projects"> Contact </a>
 		</div>
 	</header>
 
