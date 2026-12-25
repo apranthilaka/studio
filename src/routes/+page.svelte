@@ -93,7 +93,7 @@
 				audiences are actively searching for what’s genuine. We deliver authentic, human-made work
 				that sets your company apart and earns real customer trust. We don’t use AI for our work,
 				everything we create is original, embracing human emotion, creativity, and real human effort
-				over automation."
+				over automationt—because human-made is the new luxury."
 			/>
 		</div>
 	{/if}
