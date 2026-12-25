@@ -21,7 +21,9 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-<div class="bg-app m-auto flex h-screen w-full flex-col items-center justify-start px-10 2xl:p-0">
+<div
+	class="bg-app m-auto flex h-screen w-full flex-col items-center justify-start border border-red-500 px-10 2xl:p-0"
+>
 	<header
 		class="flex h-20 w-full max-w-[1440px] shrink-0 flex-row items-center justify-between text-sm"
 	>
@@ -32,7 +34,7 @@
 		</div>
 
 		<div class="flex flex-row items-center gap-5">
-			<a target="_blank" class=" cursor-not-allowed text-neutral-950" href="#"> About Us </a>
+			<a class=" text-neutral-950" href="/aboutus"> About </a>
 			<!-- <a class=" text-neutral-950" href="/projects"> Projects </a> -->
 
 			<a class=" text-neutral-950" href="/projects"> Contact </a>
