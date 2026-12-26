@@ -21,7 +21,9 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-<div class="bg-app m-auto flex h-screen w-full flex-col items-center justify-start p-10 pt-0">
+<div
+	class="bg-app m-auto flex h-screen w-full max-w-[1440px] flex-col items-center justify-start p-10 pt-0"
+>
 	<header class="flex h-20 w-full shrink-0 flex-row items-center justify-between text-sm">
 		<div class="flex flex-row items-center gap-4">
 			<div>

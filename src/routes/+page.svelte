@@ -85,7 +85,7 @@
 	{#if show}
 		<div
 			in:fly={{ y: 20, duration: 700 }}
-			class="flex max-w-[800px] flex-col items-start justify-start"
+			class="flex max-w-[800px] flex-col items-start justify-start py-30"
 		>
 			<Heading
 				heading="100% Human. Zero AI. Built for Trust."
