@@ -1,16 +1,24 @@
 <script>
 	import Heading from '#lib/components/Heading.svelte';
+	import { fly } from 'svelte/transition';
+
+	let isVisible = $state(false);
+
+	$effect(() => {
+		isVisible = true;
+	});
 </script>
 
 <main class="h-full w-full flex-1">
 	<div class="mb-10 flex h-auto w-full max-w-[1800px] items-center justify-start py-30">
-		<Heading
-			client="Romal Artwood"
-			projectType="Photography"
-			year="2026"
-			heading="The Secret Life of Things"
-			content="Industrial design, the art of helping objects tell their stories, has been a key part of Pentagram from the start. The legendary Sir Kenneth Grange, designer of the Anglepoise lamp and British Rail’s InterCity 125 train, was one of the firm’s five founders. That commitment has been maintained over the last half century by designers such as Daniel Weil and Robert Brunner, and continues to flourish through partners Jon Marshall and Piotr Woronkowicz. While the output today is just as likely to be computing hardware and electric vehicles as cookware and cosmetic packaging, the challenge of finding magic and meaning in the meeting of form and function remains the same."
-		/>
+		{#if isVisible}
+			<div in:fly={{ y: 20, duration: 700 }}>
+				<Heading
+					heading="The Secret Life of Things"
+					content="Industrial design, the art of helping objects tell their stories, has been a key part of Pentagram from the start. The legendary Sir Kenneth Grange, designer of the Anglepoise lamp and British Rail’s InterCity 125 train, was one of the firm’s five founders. That commitment has been maintained over the last half century by designers such as Daniel Weil and Robert Brunner, and continues to flourish through partners Jon Marshall and Piotr Woronkowicz. While the output today is just as likely to be computing hardware and electric vehicles as cookware and cosmetic packaging, the challenge of finding magic and meaning in the meeting of form and function remains the same."
+				/>
+			</div>
+		{/if}
 	</div>
 
 	<div class="mt-10 w-full">
