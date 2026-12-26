@@ -89,11 +89,7 @@
 		>
 			<Heading
 				heading="100% Human. Zero AI. Built for Trust."
-				content="Monkwork crafts original brand and visual identities. In a digital world full of AI,
-				audiences are actively searching for what’s genuine. We deliver authentic, human-made work
-				that sets your company apart and earns real customer trust. We don’t use AI for our work,
-				everything we create is original, embracing human emotion, creativity, and real human effort
-				over automationt—because human-made is the new luxury."
+				content="Monkwork is my personal design studio and creative playground. It’s where I explore ideas across various mediums—such as typography, print, vector, and photography. Occasionally I partner with clients on original brand and design work. No AI, no shortcuts. Just curiosity, craft, and human effort."
 			/>
 		</div>
 	{/if}
