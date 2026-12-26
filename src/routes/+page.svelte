@@ -81,7 +81,7 @@
 	]);
 </script>
 
-<div class="mb-10 flex h-auto w-full max-w-[1800px] items-center justify-start py-30">
+<div class="mb-10 flex h-auto w-full max-w-[1800px] items-center justify-start">
 	{#if show}
 		<div
 			in:fly={{ y: 20, duration: 700 }}

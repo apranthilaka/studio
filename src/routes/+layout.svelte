@@ -21,17 +21,15 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-<div class="bg-app m-auto flex h-screen w-full flex-col items-center justify-start px-10 2xl:p-0">
-	<header
-		class="flex h-20 w-full max-w-[1440px] shrink-0 flex-row items-center justify-between text-sm"
-	>
+<div class="bg-app m-auto flex h-screen w-full flex-col items-center justify-start p-10 pt-0">
+	<header class="flex h-20 w-full shrink-0 flex-row items-center justify-between text-sm">
 		<div class="flex flex-row items-center gap-4">
 			<div>
 				<a class=" text-lg font-semibold text-neutral-950" href="/"> Monk Work Studio </a>
 			</div>
 		</div>
 
-		<div class="flex flex-row items-center gap-5">
+		<div class="flex flex-row items-center gap-5 text-base">
 			<a target="_blank" class=" text-neutral-950" href="https://unsplash.com/@monkworkstudio">
 				Unsplash
 			</a>
@@ -45,9 +43,9 @@
 
 	<main
 		bind:this={container}
-		class="no-scrollbar no-scrollbar flex h-screen min-h-0 w-full flex-col items-center justify-start overflow-x-hidden overflow-y-auto pb-10"
+		class="no-scrollbar no-scrollbar flex h-screen min-h-0 w-full flex-col items-center justify-start overflow-x-hidden overflow-y-auto"
 	>
-		<div class="w-full max-w-[1440px]">
+		<div class="w-full">
 			{@render children()}
 		</div>
 	</main>
